@@ -1,0 +1,13 @@
+[
+    {"name": "Project Kickoff Meeting", "responsible": "Team Lead", "date_str": "01/10/2025"},
+    {"name": "Requirements Documentation", "responsible": "Product Manager", "date_str": "15/10/2025"},
+    {"name": "UI/UX Design Mockups", "responsible": "Design Team", "date_str": "30/10/2025"},
+    {"name": "Database Schema Design", "responsible": "Backend Team", "date_str": "15/11/2025"},
+    {"name": "API Development", "responsible": "Backend Team", "date_str": "01/12/2025"},
+    {"name": "Frontend Development", "responsible": "Frontend Team", "date_str": "15/12/2025"},
+    {"name": "Integration Testing", "responsible": "QA Team", "date_str": "10/01/2026"},
+    {"name": "User Acceptance Testing", "responsible": "Product Team", "date_str": "25/01/2026"},
+    {"name": "Production Deployment", "responsible": "DevOps Team", "date_str": "01/02/2026"},
+    {"name": "Post-Launch Review", "responsible": "All Teams", "date_str": "15/02/2026"}
+]
+
